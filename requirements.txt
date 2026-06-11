@@ -1,0 +1,26 @@
+# General dependencies for all notebooks
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+
+# For data preprocessing, feature extraction, and baseline models
+openpyxl
+
+# For sentiment analysis
+vaderSentiment
+
+# For CNN model
+tensorflow
+
+# For GNN models
+torch
+torchvision
+torchaudio
+torch-geometric
+transformers
+networkx
+
+# Optional (used in GNN visualization or graph analysis)
+scipy
